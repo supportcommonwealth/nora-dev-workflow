@@ -64,6 +64,8 @@ Clarify the feature or project before planning or coding.
 
    Initial prompt: <describe the feature or project>
 
+   DO NOT PROCEED WITHOUT INITIAL-PROMPT.TXT
+
 5. Send the message
 6. Answer the clarifying questions (use the letter/number options)
 7. When the AI outputs a PRD:
@@ -87,6 +89,12 @@ This prevents the execution loop from guessing commands.
 4. Append:
 
    Initial prompt: This repo is <brief description>
+
+      "based on this information [prd-meal-planning.md]. complete these sentence, "This [repo] is..." as an appendix to these [INITIAL-PROMPT.TXT]"
+
+or 
+
+      "based on this information [INITIAL-PROMPT.TXT]. complete these sentence, "This [repo] is..." as an appendix to these [prd-meal-planning.md]"
 
 5. Answer the clarifying questions
 6. Save the output as `.ai/AGENT.md`
